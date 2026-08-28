@@ -1,0 +1,23 @@
+name: deprem_alarm
+description: ESP32-C3 Deprem Alarm Sistemi BLE Yönetim Uygulaması
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_blue_plus: ^1.31.0   # BLE
+  permission_handler: ^11.3.0  # Android izinleri
+  shared_preferences: ^2.2.3   # Lokal kayıt
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
